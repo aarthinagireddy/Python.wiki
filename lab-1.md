@@ -26,9 +26,9 @@ Approach:
 2. Starting from second element checking each character with previous characters of the string
 3. If the character matches the previous character then adding that result to the list and continue this process for the entire string length and finally displaying the output substring with maximum length from the available substrings.
 Code:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%201.1.png?raw=true)
 Output:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%201.2.png?raw=true)
 
 Task-2: To create a dictionary from the list of tuples and to sort them according to the (subject,marks)
 Approach:
@@ -43,9 +43,9 @@ Approach:
 
 
 Code:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%202.1.png?raw=true)
 Output:
- 
+ https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%202.2.png?raw=true
 
 Task-3: To create a Airline booking Reservation system
 Approach:
@@ -57,12 +57,12 @@ Fare Class: It is a multiple inherent class. It can access its Parent classes Pa
 
 Code:
  
-
+https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%203.1.png?raw=true
 
 
 
 Output:
- 
+![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%203.2.png?raw=true) 
 Task-4: Fetching the clustering algorithm comparisons from the below link.
 https://scikit-learn.org/stable/modules/clustering.html#clustering
 Approach:
@@ -78,10 +78,10 @@ Approach:
 
 
 Code:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%204.1.png?raw=true)
 
 Output:
- 
+ https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%204.2.png?raw=true
  
 Task-5: Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set after performing EDA and report which classifier gives a better result 
 Approach:
@@ -91,14 +91,14 @@ Approach:
 4.	Calculating accuracy score of three different classification algorithms to know which classifier is the best.
 
 Code:
-
+https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%205.1.png?raw=true
  
 
 
 
 
 Output:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%205.2.png?raw=true)
 
 Observation: 
 The Accuracy score of the model built using SVM is high when compared to the accuracy score of other classification algorithms.
@@ -116,9 +116,11 @@ Approach:
 
 
 Code:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.1.png?raw=true)
 Output:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.2.png?raw=true)
+https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.3.png?raw=true
+https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.4.png?raw=true
 
  
  
@@ -129,9 +131,9 @@ For the chosen dataset the optimal k value is 3 ( using elbow method)
 Task-7: Read the data from given file and apply tokenization, lemmatization techniques, find all the trigrams and Extract the top 10 of the most repeated trigrams based on their count.
 Go through the text in the file, find all the sentences with the most repeated tri-grams, extract those sentences and concatenate those and print the concatenated result.
 Code:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%207.1.png?raw=true)
 Output:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%207.2.png?raw=true)
 Task-8: Create Multiple Regression by choosing a dataset and evaluate the model using RMSE and R2 and also report  if  you  saw  any  improvement before and after the EDA.
 Approach:
 1.	Import pandas and numpy for data cleaning.
@@ -140,10 +142,10 @@ Approach:
 4.	Compare both the scores before and after applying EDA to see any improvements.
 
 Code:
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%208.1.png?raw=true)
 Output:
- 
- 
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%208.2.png?raw=true)
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%208.3.png?raw=true)
 Observation
 After removing null values and dropping features that are not correlated, the R2 score increased slightly and RMSE score decreased.
 
