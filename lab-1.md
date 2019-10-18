@@ -4,7 +4,7 @@ Team Members:
 Manaswini Vedula -35
 Aarthi Nagireddy -24
 Yamini Saraswathi Bominneni -10
-Youtube link: 
+Youtube link: https://youtu.be/Q7BKF7GYZq0 
 Introduction: This lab work focuses on basic concepts of python programming, Web Scraping, Natural Language Processing and building various machine learning using Python in-inbuilt libraries like numpy, pandas and sklearn.
 Objective: To implement below tasks:
 1.	String Operations using python
@@ -45,7 +45,7 @@ Approach:
 Code:
  ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%202.1.png?raw=true)
 Output:
- https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%202.2.png?raw=true
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%202.2.png?raw=true)
 
 Task-3: To create a Airline booking Reservation system
 Approach:
@@ -57,7 +57,7 @@ Fare Class: It is a multiple inherent class. It can access its Parent classes Pa
 
 Code:
  
-https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%203.1.png?raw=true
+![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%203.1.png?raw=true)
 
 
 
@@ -81,7 +81,7 @@ Code:
  ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%204.1.png?raw=true)
 
 Output:
- https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%204.2.png?raw=true
+ ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%204.2.png?raw=true)
  
 Task-5: Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set after performing EDA and report which classifier gives a better result 
 Approach:
@@ -91,7 +91,7 @@ Approach:
 4.	Calculating accuracy score of three different classification algorithms to know which classifier is the best.
 
 Code:
-https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%205.1.png?raw=true
+![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%205.1.png?raw=true)
  
 
 
@@ -119,8 +119,8 @@ Code:
  ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.1.png?raw=true)
 Output:
  ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.2.png?raw=true)
-https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.3.png?raw=true
-https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.4.png?raw=true
+![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.3.png?raw=true)
+![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%206.4.png?raw=true)
 
  
  
