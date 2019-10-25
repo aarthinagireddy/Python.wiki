@@ -29,19 +29,28 @@ WorkFlow:
 Task-1: To find the Largest substring of a given string without repeating characters.
 
 Approach:
+
 1.Initally taken input from the console and storing the input in a variable.
+
 2. Starting from second element checking each character with previous characters of the string
+
 3. If the character matches the previous character then adding that result to the list and continue this process for the entire string length and finally displaying the output substring with maximum length from the available substrings.
+
 Code:
  ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%201.1.png?raw=true)
 Output:
  ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%201.2.png?raw=true)
 
 Task-2: To create a dictionary from the list of tuples and to sort them according to the (subject,marks)
+
 Approach:
+
 1.Taking input statically in the program itself
+
 2. creating an empty Dictionary 
+
 3.checking whether the key element is already present in the dictionary. If it is present, then appending the value to the existing key else just adding the new key and value to the dictionary.
+
 4. Now sorting the dictionary values based on (subjects, marks)
 
 
@@ -55,7 +64,9 @@ Output:
  ![](https://github.com/aarthinagireddy/Python/blob/master/Lab%201/Screenshots/SS%202.2.png?raw=true)
 
 Task-3: To create a Airline booking Reservation system
+
 Approach:
+
 Flight class: created this class to display airlines and airplane number by using display_flight function
 Employee class: this class for displaying the employee details using display_employee function
 Passenger class: This class to take the input from console about the passenger.
