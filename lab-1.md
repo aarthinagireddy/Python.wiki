@@ -1,12 +1,16 @@
 
 Lab Assignment-1
+
 Team Members:
 Manaswini Vedula -35
 Aarthi Nagireddy -24
 Yamini Saraswathi Bominneni -10
+
 Youtube link: https://youtu.be/Q7BKF7GYZq0 
+
 Introduction: This lab work focuses on basic concepts of python programming, Web Scraping, Natural Language Processing and building various machine learning using Python in-inbuilt libraries like numpy, pandas and sklearn.
-Objective: To implement below tasks:
+
+Objective: To implement below tasks
 1.	String Operations using python
 2.	Lists, Tuples, Sets, and Dictionaries
 3.	Inheritance
@@ -15,12 +19,15 @@ Objective: To implement below tasks:
 6.	K-Means Clustering
 7.	Implementing Natural Language Processing
 8.	Multiple Linear Regression
+
 Requirements:
 1.	PyCharm IDE
 2.	Python 3
 3.	Anaconda Interpreter
+
 WorkFlow:
 Task-1: To find the Largest substring of a given string without repeating characters.
+
 Approach:
 1.Initally taken input from the console and storing the input in a variable.
 2. Starting from second element checking each character with previous characters of the string
